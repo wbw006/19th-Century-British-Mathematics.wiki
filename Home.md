@@ -5,3 +5,4 @@
 # Died 18 October 1871
 
    Charles Babbage was an English mathematician and inventor credited for conceiving the first automatic digital computer. He is known for contributing to the founding of multiple societies. Some of those include: the Analytical Society in 1812, the Royal Astronomical Society in 1820, and the Statistical Society in 1834.
+
