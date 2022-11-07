@@ -1,4 +1,3 @@
-# **Ada Lovelace**
 ![Ada Lovelace](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcqfd.univ-lyon1.fr%2Ffiles%2F2020%2F06%2FAda_Lovelace-713x1024.jpg&f=1&nofb=1&ipt=6fbbd12fcf8878285159b027486cd14086236550ea212f30f02013da2a4758c6&ipo=images)
 
 ## Born December 10, 1815
