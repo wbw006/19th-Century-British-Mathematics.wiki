@@ -14,6 +14,6 @@ So, why don't we hear more about the Analytical Engine? This was because Baggage
 ![Closeup of the Analytical Machine](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.britannica.com%2F31%2F172531-050-E009D42C%2Fportion-Charles-Babbage-Analytical-Engine-death-mill-1871.jpg&f=1&nofb=1&ipt=8f2e5843ba4c6e0b6ed7c7759e68c79663adf697974ec6b0d0b5b9d8b74856fb&ipo=images)
 
 ### **Sources**
-* https://www.thefamouspeople.com/profiles/ada-lovelace-6234.php
-* https://www.britannica.com/story/ada-lovelace-the-first-computer-programmer
-* https://www.britannica.com/technology/Analytical-Engine
+1. https://www.thefamouspeople.com/profiles/ada-lovelace-6234.php
+1. https://www.britannica.com/story/ada-lovelace-the-first-computer-programmer
+1. https://www.britannica.com/technology/Analytical-Engine
