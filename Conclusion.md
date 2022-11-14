@@ -1,3 +1,5 @@
+Figure 1
+
 ![](https://www.maa.org/sites/default/files/images/upload_library/46/Swetz_2012_Math_Treasures/Museum_Science/thomas%20tuttle%20london1674-1702.jpg)
 
 Swetz, F. (December 2020) Mathematical Treasure: Early Modern British Advertisements and Business Cards [Photograph]. https://www.maa.org/sites/default/files/images/upload_library/46/Swetz_2012_Math_Treasures/Museum_Science/thomas%20tuttle%20london1674-1702.jpg
